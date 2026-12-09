@@ -1,0 +1,13 @@
+/01_raw_data/
+/02_processed_data/
+/04_figure_output/
+/05_table_output/
+/06_model_output/
+/07_experiments/
+/08_manuscript/
+/examples/*
+!/examples/firm_windows_synthetic.csv
+__pycache__/
+.venv/
+.env
+*.json
